@@ -1,3 +1,5 @@
+![AIO Reborn](banner.png)
+
 ![logo](https://github.com/alekmasuu/AIO-Reborn/blob/main/re-logo.png)
 # AIO Reborn | Samsung A03 Core
 
