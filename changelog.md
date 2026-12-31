@@ -1,5 +1,12 @@
 # What's new in this update?
 ### v5.1.3
+- Fix WebUI stuck on loading (script error in language table)
+- Bottom-sheet pickers for all config options, replacing native dropdowns
+- Private DNS picker with provider search, custom host, and full provider list
+- TCP congestion control picker listing algorithms from the kernel
+- Home root card replaced with live RAM usage
+- Network preset: Default, Game, Download, Streaming, Social, Browsing, Outdoor
+- Smoother WebUI on weak GPU: no large backdrop blur, banner animation pauses off-screen
 - New modern WebUI: Home, Network, Tweak, Settings pages
 - Network tweaks: TCP profiles, Private DNS, Wi-Fi low jitter, ksoftirqd boost, conntrack, fq_codel/CAKE, data saver, IPv6 check
 - Custom banner image/video, theme, dynamic color, floating navbar
